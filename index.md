@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Home
-landing-title: "Project (U)niversal (R)obotic (N)ose"
+landing-title: "Universal Olfaction"
 description: null
 image: null
 author: null

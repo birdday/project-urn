@@ -3,6 +3,7 @@ layout: page
 title: Team
 image: ./assets/images/office.jpg
 nav-menu: true
+show_tile: false
 ---
 
 <!-- Main -->
@@ -21,7 +22,7 @@ nav-menu: true
     <div class="row">
         <p>
             <span class="image left"><img src="{% link assets/images/people/chris.png %}" alt="" /></span>
-            Chris Wilmer<br><span class="team-small">University of Pittsburgh<br> <br>Chris Wilmer is the leader of Project URN and a materials scientist that specializes in the interactions between gases and surfaces. His research has focused on designing metal-organic frameworks (MOFs), which are materials that act like sponges for gases, with the aid of molecular simulations. In addition to 60+ scientific publications, he has co-founded two deep tech companies (Numat & Aeronics) and was named to the Forbes 30-Under-30 in Energy.</span>
+            Chris Wilmer<br><span class="team-small">University of Pittsburgh<br> <br>Chris Wilmer is the leader of Universal Olfaction and a materials scientist that specializes in the interactions between gases and surfaces. His research has focused on designing metal-organic frameworks (MOFs), which are materials that act like sponges for gases, with the aid of molecular simulations. In addition to 60+ scientific publications, he has co-founded two deep tech companies (Numat & Aeronics) and was named to the Forbes 30-Under-30 in Energy.</span>
         </p>
         <p>
             <span class="image left"><img src="{% link assets/images/people/nikhil.png %}" alt="" /></span>

@@ -3,6 +3,7 @@ title: Overview
 layout: landing
 image: ./assets/images/circuit.jpg
 nav-menu: true
+show_tile: false
 ---
 
 <!-- Main -->
