@@ -4,6 +4,7 @@ title: Contact
 image: ./assets/images/office.jpg
 nav-menu: true
 show_tile: false
+published: false
 ---
 
 <!-- Main -->
